@@ -1,0 +1,36 @@
+﻿{
+  "expo": {
+    "name": "App Motoboy",
+    "slug": "app-motoboy",
+    "version": "0.1.0",
+    "orientation": "portrait",
+    "scheme": "appmotoboy",
+    "userInterfaceStyle": "automatic",
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": false
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#1E293B"
+      },
+      "package": "com.appmotoboy.mobile"
+    },
+    "web": {
+      "bundler": "metro",
+      "output": "static"
+    },
+    "plugins": [
+      "expo-router",
+      ["expo-build-properties", {
+        "android": {
+          "compileSdkVersion": 35,
+          "targetSdkVersion": 35
+        }
+      }]
+    ]
+  }
+}

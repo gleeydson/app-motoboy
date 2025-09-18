@@ -1,0 +1,9 @@
+﻿node_modules
+.expo
+.dist
+.env
+npm-debug.log*
+.yarn
+package-lock.json
+.expo-shared
+.expo-dev-client
